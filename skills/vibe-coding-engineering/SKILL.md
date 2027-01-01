@@ -1,28 +1,28 @@
 ---
 name: vibe-coding-engineering
-description: Apply an 80-point engineering standard to substantial web or software builds, production-readiness audits, security hardening, UI quality reviews, and release qualification. Verify relevant controls, avoid AI overengineering, and report evidence and exceptions. Use for explicit checklist requests or substantial project/release work; do not turn small edits into full audits.
+description: Apply an 81-point engineering standard to substantial web or software builds, production-readiness audits, security hardening, privacy and legal-readiness checks, UI quality reviews, and release qualification. Verify relevant controls, avoid AI overengineering, and report evidence and exceptions. Use for explicit checklist requests or substantial project/release work; do not turn small edits into full audits.
 license: MIT
 metadata:
   author: Ali Abbas Warraich
   organization: AA Developers
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Vibe Coding Engineering
 
-Build reliable, maintainable software rather than merely generating working code. Use the numbered [80-point checklist](references/checklist.md) as a decision framework, not a mandate to add every technology.
+Build reliable, maintainable software rather than merely generating working code. Use the numbered [81-point checklist](references/checklist.md) as a decision framework, not a mandate to add every technology.
 
 ## Choose a mode
 
 - **Build or substantial enhancement:** determine requirements, examine current architecture, prioritize relevant controls, implement authorized changes, and verify success.
-- **Audit:** inspect evidence read-only by default; classify all 80 controls if a complete audit was requested. Do not modify the repository or production unless asked.
+- **Audit:** inspect evidence read-only by default; classify all 81 controls if a complete audit was requested. Do not modify the repository or production unless asked.
 - **Harden or remediate:** address the requested risks in priority order, preserve stable behavior and test the changes.
 - **Release review:** verify applicable controls, integration behavior, safe rollout and rollback evidence. Deployment only with authorization.
 - **Narrow edit:** use relevant principles only; no full checklist report unless requested.
 
 ## Workflow
 
-1. Establish scope, intended users, actual stack, deployment environment, data flows and trust boundaries. Read project-level guidance and existing source before choosing changes. For missing critical requirements, clarify rather than invent.
+1. Establish scope, intended users, actual stack, deployment environment, data flows and trust boundaries. For legal readiness, determine deployment and audience jurisdictions, data processing, and relevant product obligations before drafting notices or claiming compliance. Read project-level guidance and existing source before choosing changes. For missing critical requirements, clarify rather than invent.
 2. Read the checklist. For a full audit, use every numbered item. For a targeted task, read only relevant sections. Mark inapplicable architecture or product features instead of adding them artificially. Preserve the existing design, framework and stable subsystem contracts.
 3. Prioritize security, data integrity, user-visible correctness and privacy ahead of optional optimization. Identify the simplest adequate architecture. Separate local, staging and production concerns. Record provider-dependent items rather than claiming unverified capabilities.
 4. In implementation mode, make the smallest correct authorized changes. Never expose secrets or private records, disable authorization to pass a test, invent public claims, or copy a design reference's exact identity/content. Do not install dependencies, services or infrastructure merely to satisfy a control. Do not mutate live data, provision paid services or publish/deploy without appropriate authorization.
@@ -37,7 +37,7 @@ Build reliable, maintainable software rather than merely generating working code
 - **Pending:** applicable control is not implemented or has not been verified; explain risk, blocker and next step.
 - **N/A:** control does not apply to actual architecture or requirements; give the reason.
 
-An audit is not a security certification. Never report production readiness solely from a local demo, a configuration flag, a generated test or a checklist score. Explicitly flag unresolved material security, data integrity and operational risks. Do not silently score N/A as an implemented feature.
+An audit is neither a security certification nor a legal opinion. Never report production readiness solely from a local demo, a configuration flag, a generated test or a checklist score. Explicitly flag unresolved material security, data integrity, privacy, legal and operational risks. Do not silently score N/A as an implemented feature.
 
 ## Key examples
 

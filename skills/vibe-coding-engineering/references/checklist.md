@@ -1,8 +1,8 @@
-# 80-point production engineering checklist
+# 81-point production engineering checklist
 
 Use each number once in a full audit. Apply the control only where its purpose is relevant. A control can be satisfied by a suitable equivalent; explain the mapping, verification environment and any limits. Do not confuse code or configuration presence with observed production behavior.
 
-The original 48 controls cover production engineering essentials. Points 49–80 extend the baseline with intentional design, deeper security verification and maintainability. The later security items require distinct evidence beyond the earlier controls.
+The original 48 controls cover production engineering essentials. Points 49–80 extend the baseline with intentional design, deeper security verification and maintainability. The later security items require distinct evidence beyond the earlier controls. Point 81 covers privacy and legal readiness.
 
 ### Performance and efficient data handling
 
@@ -156,3 +156,8 @@ The original 48 controls cover production engineering essentials. Points 49–80
 78. **Clear conditional logic.** Simplify redundant conditions and nesting when equivalence is established. Preserve explicit security checks; test boundary cases such as nulls, permissions and route matching.
 79. **Justified dependencies.** Check existing project capabilities before adding packages. Evaluate maintenance, licensing, size and security; remove a dependency only after confirming usage and testing. Distinct from updating vulnerable dependencies.
 80. **Post-change review.** After implementing the feature, inspect the diff for unnecessary complexity, accidental scope changes and regressions; perform safe cleanup, review the result and rerun relevant tests. Report concrete evidence and remaining risks.
+
+
+### Privacy and legal readiness
+
+81. **Privacy policy and applicable legal obligations.** Identify the operator, target jurisdictions, intended users, product activities, actual data flows, vendors, retention and rights requests. Verify current applicable requirements using primary official sources; do not assume every law applies in every country. For a public site, provide a visible privacy notice or policy that accurately reflects real practices, accessible from the footer and at relevant collection points. Where applicable, implement lawful processing, data minimization, consent and preference controls, cookie/tracker disclosures, retention and deletion, access/correction/export procedures, third-party processor and transfer safeguards, and appropriate handling of children’s data. Add accurate terms of service, refund or cancellation information, accessibility disclosures, business/contact disclosures, licenses/attribution and other product-specific notices when required. Verify that the implementation matches the notices: test data collection, consent choices, access/deletion flows and policy links as applicable. Document unresolved jurisdiction, contractual or regulatory questions, and have qualified counsel or the responsible operator review substantive legal documents and decisions before release. Never invent compliance claims, copy unrelated policies, collect needless personal data, or treat generated legal text as proof of compliance. If a requirement does not apply, explain why; do not create unnecessary tracking or consent mechanisms merely to fill a checklist.
