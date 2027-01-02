@@ -1,21 +1,21 @@
 ---
 name: vibe-coding-engineering
-description: Apply an 81-point engineering standard to substantial web or software builds, production-readiness audits, security hardening, privacy and legal-readiness checks, UI quality reviews, and release qualification. Verify relevant controls, avoid AI overengineering, and report evidence and exceptions. Use for explicit checklist requests or substantial project/release work; do not turn small edits into full audits.
+description: Apply an 82-point engineering standard to substantial web or software builds, production-readiness audits, security hardening, privacy, child-safeguarding and legal-readiness checks, UI quality reviews, and release qualification. Verify relevant controls, avoid AI overengineering, and report evidence and exceptions. Use for explicit checklist requests or substantial project/release work; do not turn small edits into full audits.
 license: MIT
 metadata:
   author: Ali Abbas Warraich
   organization: AA Developers
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # Vibe Coding Engineering
 
-Build reliable, maintainable software rather than merely generating working code. Use the numbered [81-point checklist](references/checklist.md) as a decision framework, not a mandate to add every technology.
+Build reliable, maintainable software rather than merely generating working code. Use the numbered [82-point checklist](references/checklist.md) as a decision framework, not a mandate to add every technology.
 
 ## Choose a mode
 
 - **Build or substantial enhancement:** determine requirements, examine current architecture, prioritize relevant controls, implement authorized changes, and verify success.
-- **Audit:** inspect evidence read-only by default; classify all 81 controls if a complete audit was requested. Do not modify the repository or production unless asked.
+- **Audit:** inspect evidence read-only by default; classify all 82 controls if a complete audit was requested. Do not modify the repository or production unless asked.
 - **Harden or remediate:** address the requested risks in priority order, preserve stable behavior and test the changes.
 - **Release review:** verify applicable controls, integration behavior, safe rollout and rollback evidence. Deployment only with authorization.
 - **Narrow edit:** use relevant principles only; no full checklist report unless requested.

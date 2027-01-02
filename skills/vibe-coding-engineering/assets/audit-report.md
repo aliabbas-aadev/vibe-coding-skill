@@ -16,7 +16,7 @@ Evidence restrictions (access, mocks, missing environment):
 
 ## Controls
 
-Use one row per applicable numbered item; for a complete 81-point audit include all IDs 1–81, including N/A. Copy titles from references/checklist.md. Do not fabricate evidence.
+Use one row per applicable numbered item; for a complete 82-point audit include all IDs 1–82, including N/A. Copy titles from references/checklist.md. Do not fabricate evidence.
 
 | ID | Control | Status | Evidence and environment | Risk / next action |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Use one row per applicable numbered item; for a complete 81-point audit include 
 - UI/viewport/accessibility checks:
 - Integration tests: actual services vs mocks:
 - Privacy/legal review: verified jurisdictions, data flows, relevant notices and unresolved issues:
+- Age assurance and guardian authorization (when applicable): evidence, privacy safeguards and unresolved questions:
 - Failed or unexecuted checks:
 - Synthetic fixture cleanup:
 
